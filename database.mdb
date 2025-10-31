@@ -1,0 +1,23 @@
+<%
+' Database connection string
+Dim conn, sql, name, email
+Set conn = Server.CreateObject("ADODB.Connection")
+
+' Replace with your database path
+conn.Open "Provider=Microsoft.Jet.OLEDB.4.0;Data Source=C:\path\to\your\database.mdb"
+
+' Get form data
+name = Request.Form("name")
+email = Request.Form("email")
+
+' Save data to the database
+sql = "INSERT INTO Users (Name, Email) VALUES ('" & name & "', '" & email & "')"
+conn.Execute(sql)
+
+' Close connection
+conn.Close
+Set conn = Nothing
+
+' Success message
+Response.Write("<h2>Thank you, your details have been saved!</h2>")
+%>
