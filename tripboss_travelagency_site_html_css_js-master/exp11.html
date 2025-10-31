@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Save Data in Database</title>
+    <style>
+        body {
+            background-color: #f0f8ff;
+            font-family: Arial, sans-serif;
+        }
+        .form-container {
+            width: 300px;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: #ffffff;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+        .form-container input[type="text"],
+        .form-container input[type="email"],
+        .form-container input[type="submit"] {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .form-container input[type="submit"] {
+            background-color: #4CAF50;
+            color: white;
+            cursor: pointer;
+        }
+        .form-container input[type="submit"]:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <%
+' Database connection string
+Dim conn, sql, name, email
+Set conn = Server.CreateObject("ADODB.Connection")
+
+' Replace with your database path
+conn.Open "Provider=Microsoft.Jet.OLEDB.4.0;Data Source=C:\path\to\your\database.mdb"
+
+' Get form data
+name = Request.Form("name")
+email = Request.Form("email")
+
+' Save data to the database
+sql = "INSERT INTO Users (Name, Email) VALUES ('" & name & "', '" & email & "')"
+conn.Execute(sql)
+
+' Close connection
+conn.Close
+Set conn = Nothing
+
+' Success message
+Response.Write("<h2>Thank you, your details have been saved!</h2>")
+%>
+
+    <div class="form-container">
+        <h2>Enter Your Details</h2>
+        <form method="POST" action="saveData.asp">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+            
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            
+            <input type="submit" value="Submit">
+        </form>
+    </div>
+</body>
+</html>

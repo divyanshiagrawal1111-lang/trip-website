@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amity University Rajasthan</title>
+    <style>
+        /* General Styling */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        h1, h2 {
+            margin: 10px;
+        }
+        p {
+            margin: 10px 10px;
+        }
+
+        /* Layout Styling */
+        .header {
+            height: 10vh;
+            background-color: green;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+        .header img {
+            height: 80px;
+            margin-right: 10px;
+        }
+        .nav {
+            display: flex;
+            gap: 20px;
+        }
+        .nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .nav a:hover {
+            text-decoration: underline;
+        }
+        
+        .main-content {
+            display: flex;
+            height: 90vh;
+        }
+        .left-column {
+            width: 25%;
+            display: flex;
+            flex-direction: column;
+            background-color: skyblue;
+            border-right: 1px solid #ccc;
+        }
+        .left-column > div {
+            padding: 10px;
+            border-bottom: 1px solid #ccc;
+        }
+        .right-column {
+            width: 75%;
+            display: flex;
+            background-color: pink;
+            flex-direction: column;
+        }
+        .right-column > div {
+            flex: 1;
+            padding: 10px;
+            border-bottom: 1px solid #ccc;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <div class="header">
+        <div style="display: flex; align-items: center;">
+            <img src="download.png" alt="Amity University Logo">
+            <h1>Amity University Rajasthan</h1>
+        </div>
+        <div class="nav">
+            <a href="#">Home</a>
+            <a href="#">Contact</a>
+            <a href="#">Images</a>
+            <a href="#">About Us</a>
+        </div>
+    </div>
+
+    <!-- Main Content Section -->
+    <div class="main-content">
+        <!-- Left Column -->
+        <div class="left-column">
+            <div>
+                <h2>Courses Offered</h2>
+                <p>Amity University Rajasthan offers a range of undergraduate, postgraduate, and doctoral programs across various disciplines, including:</p>
+                <ol>
+                    <li>Engineering & Technology</li>
+                    <li>Business Administration</li>
+                    <li>Law</li>
+                    <li>Arts & Humanities</li>
+                    <li>Journalism & Mass Communication</li>
+                    <li>Sciences</li>
+                </ol>
+            </div>
+            <div>
+                <h2>Contact Information</h2>
+                <p>Amity University Rajasthan</p>
+                <p>Jaipur, Rajasthan, India</p>
+                <p>Phone: +91 9875xxxxxx</p>
+                <p>Email: info@amity.edu</p>
+            </div>
+        </div>
+
+        <!-- Right Column -->
+        <div class="right-column">
+            <div>
+                <h2>About Amity University</h2>
+                <p>Amity University Rajasthan is a prestigious institution focused on providing quality education in diverse fields. With a sprawling campus, state-of-the-art facilities, and a commitment to fostering innovation, the university attracts students from all over the world.</p>
+            </div>
+            <div>
+                <h2>Amity School of Engineering & Technology</h2>
+                <p>The Amity School of Engineering & Technology offers a comprehensive range of programs designed to produce well-rounded professionals in fields like Computer Science, Mechanical Engineering, Civil Engineering, Electronics, and more. The school is equipped with cutting-edge labs and highly qualified faculty.</p>
+            </div>
+            <div>
+                <h2>Placements</h2>
+                <p>Amity University Rajasthan has an impressive placement record, with numerous companies visiting the campus each year. The Career Services team provides comprehensive support, from career counseling to interview preparation, ensuring students are ready to succeed in their chosen fields.</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

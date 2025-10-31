@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amity University Rajasthan - Student Information Form</title>
+    <style>
+        /* General Styling */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #d5f5e3;
+        }
+
+        h1, h2 {
+            margin: 10px;
+        }
+
+        p {
+            margin: 10px 10px;
+        }
+
+        /* Header Styling */
+        .header {
+            height: 10vh;
+            background-color: skyblue;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        .header img {
+            height: 80px;
+            margin-right: 10px;
+        }
+
+        .nav {
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Layout Styling */
+        .main-content {
+            display: flex;
+            height: auto;
+            min-height: 90vh;
+        }
+
+        .left-column {
+            width: 25%;
+            display: flex;
+            flex-direction: column;
+            background-color: pink;
+            border-right: 1px solid #ccc;
+        }
+
+        .left-column > div {
+            padding: 10px;
+            border-bottom: 1px solid #ccc;
+        }
+
+        .right-column {
+            width: 75%;
+            padding: 20px;
+        }
+
+        /* Form Styling */
+        label {
+            color: #6cace4;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        input[type="text"], input[type="email"], input[type="date"], input[type="tel"], select {
+            color: #4a4a4a;
+            width: 50%;
+            padding: 5px;
+            margin-bottom: 15px;
+            border: 1px solid black;
+            border-radius: 5px;
+        }
+
+        .button {
+            background-color: rgb(81, 142, 20);
+            border: none;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .button:hover {
+            background-color: rgb(50, 100, 15);
+        }
+
+        .form-section {
+            margin: 20px 0;
+            padding: 20px;
+            background-color: #ACE1AF;
+            border: 2px solid black;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <div class="header">
+        <div style="display: flex; align-items: center;">
+            <img src="download.png" alt="Amity University Logo">
+            <h1>Amity University Rajasthan</h1>
+        </div>
+        <div class="nav">
+            <a href="#">Home</a>
+            <a href="#">Contact</a>
+            <a href="#">Images</a>
+            <a href="#">About Us</a>
+        </div>
+    </div>
+
+    <!-- Main Content Section -->
+    <div class="main-content">
+        <!-- Left Column -->
+        <div class="left-column">
+            <div>
+                <h2>Courses Offered</h2>
+                <ol>
+                    <li>Engineering & Technology</li>
+                    <li>Business Administration</li>
+                    <li>Law</li>
+                    <li>Arts & Humanities</li>
+                    <li>Journalism & Mass Communication</li>
+                    <li>Sciences</li>
+                </ol>
+            </div>
+            <div>
+                <h2>Contact Information</h2>
+                <p>Amity University Rajasthan</p>
+                <p>Jaipur, Rajasthan, India</p>
+                <p>Phone: +91 9875xxxxxx</p>
+                <p>Email: info@amity.edu</p>
+            </div>
+        </div>
+
+        <!-- Right Column -->
+        <div class="right-column">
+            <h2>Student Information Form</h2>
+            <form action="#" method="post" class="form-section">
+                <!-- Personal Information -->
+                <h3>Personal Information</h3>
+                <label for="name">Name:</label><br>
+                <input type="text" id="name" name="name" required><br>
+
+                <label for="dob">Date of Birth:</label><br>
+                <input type="date" id="dob" name="dob" required><br>
+
+                <label for="gender">Gender:</label><br>
+                <input type="radio" id="male" name="gender" value="male"> Male
+                <input type="radio" id="female" name="gender" value="female"> Female
+                <input type="radio" id="other" name="gender" value="other"> Other<br><br>
+
+                <!-- Contacts -->
+                <h3>Contact Information</h3>
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" required><br>
+
+                <label for="phone">Phone Number:</label><br>
+                <input type="tel" id="phone" name="phone" required><br>
+
+                <!-- Academic Information -->
+                <h3>Academic Information</h3>
+                <label for="enrollment">Enrollment Number:</label><br>
+                <input type="text" id="enrollment" name="enrollment" required><br>
+
+                <label for="program">Program:</label><br>
+                <select id="program" name="program" required>
+                    <option value="" disabled selected>Select a program</option>
+                    <option value="Engineering">Engineering</option>
+                    <option value="Medical">Medical</option>
+                    <option value="Business">Business</option>
+                    <option value="Economics">Economics</option>
+                    <option value="Law">Law</option>
+                </select><br>
+
+                <label for="year">Year of Study:</label><br>
+                <select id="year" name="year" required>
+                    <option value="" disabled selected>Select</option>
+                    <option value="1">1st Year</option>
+                    <option value="2">2nd Year</option>
+                    <option value="3">3rd Year</option>
+                    <option value="4">4th Year</option>
+                </select><br>
+
+                <input type="submit" class="button" value="Submit">
+            </form>
+        </div>
+    </div>
+</body>
+
+</html>
